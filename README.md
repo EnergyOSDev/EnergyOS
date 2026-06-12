@@ -1,4 +1,4 @@
-🔥 Official repo for EnergyOS source code...
+🔥 The official repo for EnergyOS...
 ----------------------------------------------
 EnergyOS is a distribution of Android x86 that is based on Android 16, and designed for any device.
 
@@ -18,5 +18,6 @@ We used: Dell Latitude 3410, Core i3 10110U, 16GB DDR4, 1TB Micron M.2 NVMe, run
 
 ----------------------------------------------
 🍀 Good luck with building! If in doubt, use the r/EnergyOS subreddit or the EnergyOS Discord.
+
 ----------------------------------------------
 
